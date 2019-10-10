@@ -12,7 +12,7 @@
 
 ***2019.10.08***
 - Docker container https 통신포트 변경 - **Yeonggyu Kim**
-방학중 시간표 테이터 추가 - **Taewan Park**
+- 방학중 시간표 테이터 추가 - **Taewan Park**
 
 ***2019.10.09***
 - Jenkins 를 통한 CI/CD 환경 구축. DooD 구성을 통하여 Github Push 이벤트 발생 시 자동으로 컨테이너 업데이트 및 배포환경 구성. - **Yeonggyun Kim**
