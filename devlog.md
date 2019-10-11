@@ -18,3 +18,9 @@
 - Jenkins 를 통한 CI/CD 환경 구축. DooD 구성을 통하여 Github Push 이벤트 발생 시 자동으로 컨테이너 업데이트 및 배포환경 구성. - **Yeonggyun Kim**
 - 방학 및 계절학기 시간표 라우팅 추가 - **Yeonggyun Kim**
 - 계절학기 시간표 데이터 추가 - **Taewan Park**
+
+***2019.10.10***
+- 라이센스 추가(GPL3.0)) - **Yeonggyun Kim**
+
+***2019.10.11***
+- 베이스 NodeJS Doker 이미지 변경 : node:12 => node:dubnium-alpine.     빌드 결과 이미지 1/10 으로 경량화. -  **Yeonggyun Kim**
