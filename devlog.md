@@ -24,3 +24,8 @@
 
 ***2019.10.11***
 - 베이스 NodeJS Doker 이미지 변경 : node:12 => node:dubnium-alpine.     빌드 결과 이미지 1/10 으로 경량화. -  **Yeonggyun Kim**
+
+***2019.10.24***
+- 셔틀콕 정류장 분리완료. (외선 : Shuttlecock_I, 내선: Shuttlecock_O)
+- 셔틀콕 내선 정류장 시간표 추가
+- 정류장명칭 변경에 따른 라우팅 수정
