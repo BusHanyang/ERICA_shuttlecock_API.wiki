@@ -37,5 +37,10 @@
 - 2019_OSS 브랜치 분리. 오픈소스 기초 개발 과제제출용 브랜치.
 - 2019_OSS 브랜치에 대해 HTTPS 연결기능 제거. - **Yeonggyun Kim**
 
-**2019.11.01**
+**2019.11.21**
 - 직접 기간과 일시를 정하지 않아도, 정류장 명만 입력하면 현재 분기의 데이터를 가져오도록 함. - **Yeonggyun Kim**
+
+**2019.12.01**
+- Google App Engine 서비스용 브랜치 생성
+- GAE 서비스를 위하여 자체 https 서버 생성코드 삭제. 메인 서비스 포트 변경(`3000` → `8080`)
+- 링크 : [https://hyu-shuttlebus.appspot.com/](https://hyu-shuttlebus.appspot.com) - **Yeonggyun Kim**
