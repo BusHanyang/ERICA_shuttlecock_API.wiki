@@ -44,3 +44,7 @@
 - Google App Engine 서비스용 브랜치 생성
 - GAE 서비스를 위하여 자체 https 서버 생성코드 삭제. 메인 서비스 포트 변경(`3000` → `8080`)
 - 링크 : [https://hyu-shuttlebus.appspot.com/](https://hyu-shuttlebus.appspot.com) - **Yeonggyun Kim**
+
+**2019.12.02**
+- Google App Engine을 메인서버로 결정함에 따라 중복된 목적성을 가진 2019_OSS 브랜치 삭제.<br>
+- PR이 완료된 ES_lint 브랜치 삭제 - **Yeonggyun Kim**
