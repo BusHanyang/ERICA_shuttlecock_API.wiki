@@ -48,3 +48,11 @@
 **2019.12.02**
 - Google App Engine을 메인서버로 결정함에 따라 중복된 목적성을 가진 2019_OSS 브랜치 삭제.<br>
 - PR이 완료된 ES_lint 브랜치 삭제 - **Yeonggyun Kim**
+
+**2019.12.08**
+- 주중/주말 판별 Switch-Case 구문에서 식별자를 String 형식으로 받아와 모두 default 값인 week 로 처리되는 버그 수정. - **Yeonggyun Kim**
+
+**2019.12.22**
+- 대한민국의 공휴일에는 주말기준 시간표로 처리되도록 수정.
+- Google Cloud Platform 에 사용되는 gcloudignore 파일 아이템 수정.
+- Github Actions 스크립트 Docker 관련 포트 수정.
