@@ -1,4 +1,5 @@
 # Service Diagram
+* 개발용 서버의 서비스 다이어그램입니다.
 
 ![shuttle-api](https://user-images.githubusercontent.com/29659112/66545559-f1169200-eb75-11e9-9856-5de0e14f7934.png)
 
